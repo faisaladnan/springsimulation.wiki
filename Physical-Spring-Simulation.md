@@ -1,4 +1,3 @@
-#summary Physical Spring Simulation.
 
 = Introduction =
 
